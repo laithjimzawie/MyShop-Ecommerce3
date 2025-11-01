@@ -1,0 +1,12 @@
+C:\Users\ONE BY ONE\Desktop\api 2025\abu hdod corses\c#\MyShop.Api\MyShop.Core\bin\Debug\net8.0\MyShop.Core.deps.json
+C:\Users\ONE BY ONE\Desktop\api 2025\abu hdod corses\c#\MyShop.Api\MyShop.Core\bin\Debug\net8.0\MyShop.Core.dll
+C:\Users\ONE BY ONE\Desktop\api 2025\abu hdod corses\c#\MyShop.Api\MyShop.Core\bin\Debug\net8.0\MyShop.Core.pdb
+C:\Users\ONE BY ONE\Desktop\api 2025\abu hdod corses\c#\MyShop.Api\MyShop.Core\obj\Debug\net8.0\MyShop.Core.csproj.AssemblyReference.cache
+C:\Users\ONE BY ONE\Desktop\api 2025\abu hdod corses\c#\MyShop.Api\MyShop.Core\obj\Debug\net8.0\MyShop.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ONE BY ONE\Desktop\api 2025\abu hdod corses\c#\MyShop.Api\MyShop.Core\obj\Debug\net8.0\MyShop.Core.AssemblyInfoInputs.cache
+C:\Users\ONE BY ONE\Desktop\api 2025\abu hdod corses\c#\MyShop.Api\MyShop.Core\obj\Debug\net8.0\MyShop.Core.AssemblyInfo.cs
+C:\Users\ONE BY ONE\Desktop\api 2025\abu hdod corses\c#\MyShop.Api\MyShop.Core\obj\Debug\net8.0\MyShop.Core.csproj.CoreCompileInputs.cache
+C:\Users\ONE BY ONE\Desktop\api 2025\abu hdod corses\c#\MyShop.Api\MyShop.Core\obj\Debug\net8.0\MyShop.Core.dll
+C:\Users\ONE BY ONE\Desktop\api 2025\abu hdod corses\c#\MyShop.Api\MyShop.Core\obj\Debug\net8.0\refint\MyShop.Core.dll
+C:\Users\ONE BY ONE\Desktop\api 2025\abu hdod corses\c#\MyShop.Api\MyShop.Core\obj\Debug\net8.0\MyShop.Core.pdb
+C:\Users\ONE BY ONE\Desktop\api 2025\abu hdod corses\c#\MyShop.Api\MyShop.Core\obj\Debug\net8.0\ref\MyShop.Core.dll

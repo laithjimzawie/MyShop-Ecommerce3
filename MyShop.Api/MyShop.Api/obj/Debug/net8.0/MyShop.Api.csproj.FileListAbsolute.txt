@@ -1,0 +1,7 @@
+C:\Users\ONE BY ONE\Desktop\api 2025\abu hdod corses\c#\MyShop.Api\MyShop.Api\obj\Debug\net8.0\MyShop.Api.csproj.AssemblyReference.cache
+C:\Users\ONE BY ONE\Desktop\api 2025\abu hdod corses\c#\MyShop.Api\MyShop.Api\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\ONE BY ONE\Desktop\api 2025\abu hdod corses\c#\MyShop.Api\MyShop.Api\obj\Debug\net8.0\MyShop.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ONE BY ONE\Desktop\api 2025\abu hdod corses\c#\MyShop.Api\MyShop.Api\obj\Debug\net8.0\MyShop.Api.AssemblyInfoInputs.cache
+C:\Users\ONE BY ONE\Desktop\api 2025\abu hdod corses\c#\MyShop.Api\MyShop.Api\obj\Debug\net8.0\MyShop.Api.AssemblyInfo.cs
+C:\Users\ONE BY ONE\Desktop\api 2025\abu hdod corses\c#\MyShop.Api\MyShop.Api\obj\Debug\net8.0\MyShop.Api.csproj.CoreCompileInputs.cache
+C:\Users\ONE BY ONE\Desktop\api 2025\abu hdod corses\c#\MyShop.Api\MyShop.Api\obj\Debug\net8.0\MyShop.Api.MvcApplicationPartsAssemblyInfo.cache
